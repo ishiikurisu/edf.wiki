@@ -16,7 +16,7 @@ Example usage
 
 This snippet shows how to convert the EDF file to a CSV one, using tools already available on the package.
 
-```
+``` go
 package main
 
 import "github.com/ishiikurisu/edf"
