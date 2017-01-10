@@ -24,8 +24,8 @@ import "fmt"
 
 func main() {
     edfFile := "your_file.edf"
-    header, records := edf.ReadFile(edfFile)
-    fmt.Println(edf.WriteCSV(header, records))
+    edfContents := edf.ReadFile(edfFile)
+    fmt.Println(edfContents.WriteCSV())
 }
 ```
 
